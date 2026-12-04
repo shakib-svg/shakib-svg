@@ -6,7 +6,8 @@
 Research Engineer at LaTIM | AI, computer vision and signal processing
 <!-- Discreet rotating subtitle (remote service; the static subtitle above remains if it fails) -->
 <a href="https://github.com/shakib-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=F59E0B&background=00000000&center=true&vCenter=true&width=520&lines=Research+Engineer+at+LaTIM;Industrial+Anomaly+Detection;Explainable+Deep+Learning;Signal+Processing+%26+Medical+AI" alt="Rotating keywords: Research Engineer at LaTIM, Industrial Anomaly Detection, Explainable Deep Learning, Signal Processing and Medical AI" />
+  
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=F59E0B&background=00000000&center=true&vCenter=true&width=520&lines=Research+Engineer+at+LaTIM;Industrial+Anomaly+Detection;Explainable+Deep+Learning;Signal+Processing+%26+Medical+AI" alt="Rotating keywords: Research Engineer at LaTIM, Industrial Anomaly Detection, Explainable Deep Learning, Signal Processing and Medical AI" />
 </a>
 <a href="https://www.linkedin.com/in/ShakibYoussef"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Shakib Youssef" /></a> 
 <a href="mailto:shakib.youssef@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIwIDRINGEyIDIgMCAwIDAtMiAydjEyYTIgMiAwIDAgMCAyIDJoMTZhMiAyIDAgMCAwIDItMlY2YTIgMiAwIDAgMC0yLTJ6bTAgNC4yNC04IDUtOC01VjZsOCA1IDgtNXYyLjI0eiIvPjwvc3ZnPg==" alt="Email — shakib.youssef@outlook.com (Outlook)" /></a> 
