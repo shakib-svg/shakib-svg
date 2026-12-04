@@ -39,8 +39,10 @@ Multivariate signals → Image encoding (GADF · GASF · MTF) → Convolutional 
 - Sensor-level fault localization through Grad-CAM and Layer-wise Relevance Propagation (LRP)
 - Validated on the Tennessee Eastman Process benchmark
 - Complementary validation on real industrial pilot data
+  
 💼 Experience
 Period	Role	Organization
+
 🟠 Dec. 2026 – Present	Research Engineer — ReBone	LaTIM, Brest
 Mar. 2026 – Sep. 2026	R&D Intern — Computer Vision & Anomaly Detection	IFP Énergies nouvelles
 May 2025 – Sep. 2025	R&D Intern — Depth Cameras & Pose Estimation	Ivanae Medical / LaTIM
