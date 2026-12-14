@@ -1,0 +1,30 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "15 4 * * *" # every day at 04:15 UTC
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#F59E0B
+            dist/snake-dark.svg?palette=github-dark&color_snake=#F59E0B&color_dots=#161b22,#5c3d0a,#8a5a0b,#c47f0a,#F59E0B
+
+      # Published to the separate "output" branch, committed under the profile owner's identity.
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          author: Shakib YOUSSEF <120713375+shakib-svg@users.noreply.github.com>
+          committer: Shakib YOUSSEF <120713375+shakib-svg@users.noreply.github.com>
+          commit_message: "chore: update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
