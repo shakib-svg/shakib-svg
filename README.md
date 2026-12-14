@@ -56,32 +56,6 @@ class ShakibYoussef:
 
 ---
 
-## 🔬 Research highlight — Industrial anomaly detection (IFPEN)
-
-> **Unsupervised fault detection & sensor-level localization on multivariate industrial time series, through computer vision.**
-
-```mermaid
-flowchart LR
-    A[📈 Multivariate<br/>sensor signals] --> B[🖼️ Signal-to-image<br/>GADF · GASF · MTF]
-    B --> C[🧠 Convolutional<br/>autoencoder]
-    C --> D[⚠️ Anomaly<br/>score]
-    D --> E[🔍 Explainability<br/>Grad-CAM · LRP]
-    E --> F[📍 Faulty sensor<br/>localization]
-    style A fill:#0D1117,stroke:#F59E0B,color:#E6EDF3
-    style B fill:#0D1117,stroke:#F59E0B,color:#E6EDF3
-    style C fill:#0D1117,stroke:#F59E0B,color:#E6EDF3
-    style D fill:#0D1117,stroke:#F59E0B,color:#E6EDF3
-    style E fill:#0D1117,stroke:#F59E0B,color:#E6EDF3
-    style F fill:#F59E0B,stroke:#F59E0B,color:#0D1117
-```
-
-- **Signal-to-image encoding** with Gramian Angular Fields (GADF, GASF) and Markov Transition Fields (MTF)
-- **Convolutional autoencoders** for fully unsupervised fault detection
-- **Sensor-level localization** with Grad-CAM and Layer-wise Relevance Propagation
-- Validated on the **Tennessee Eastman Process** benchmark, then on **real industrial pilot data**
-
----
-
 ## 💼 Experience
 
 | Period | Role | Organization |
