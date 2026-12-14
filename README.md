@@ -222,6 +222,12 @@ Other work without a public repository: **multi-camera surveillance** (YOLOv10 +
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shakib-svg&bg_color=0D1117&color=E6EDF3&line=F59E0B&point=F59E0B&hide_border=true&area=true&custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity graph" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shakib-svg/shakib-svg/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shakib-svg/shakib-svg/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/shakib-svg/shakib-svg/output/snake-dark.svg" alt="Snake animation eating the contribution graph" />
+</picture>
+
 </div>
 
 ---
