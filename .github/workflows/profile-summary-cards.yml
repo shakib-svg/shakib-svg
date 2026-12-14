@@ -35,4 +35,11 @@ jobs:
           BRANCH_NAME: "main"
           UTC_OFFSET: 2 # Paris (CEST); use 1 in winter if you prefer exact CET
           EXCLUDE: ""
-          AUTO_PUSH: true
+          AUTO_PUSH: false # committed below under the profile owner's identity
+      - name: Commit summary cards
+        run: |
+          git config user.name "Shakib YOUSSEF"
+          git config user.email "120713375+shakib-svg@users.noreply.github.com"
+          git add profile-summary-card-output
+          git commit -m "chore: update profile summary cards" || exit 0
+          git push
