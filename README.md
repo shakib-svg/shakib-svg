@@ -194,8 +194,6 @@ Other work without a public repository: **multi-camera surveillance** (YOLOv10 +
 <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub statistics for shakib-svg" />
 <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repositories per language for shakib-svg" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shakib-svg&bg_color=0D1117&color=E6EDF3&line=F59E0B&point=F59E0B&hide_border=true&area=true&custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity graph" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shakib-svg/shakib-svg/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shakib-svg/shakib-svg/output/snake.svg" />
