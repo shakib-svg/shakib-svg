@@ -17,6 +17,7 @@
 <a href="mailto:shakib.youssef@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 <a href="https://shakib-svg.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfolio" /></a>
 <a href="https://doi.org/10.1109/ICABME66883.2025.11211811"><img src="https://img.shields.io/badge/IEEE-2%20papers-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE publications" /></a>
+<a href="https://orcid.org/0009-0004-6450-2672"><img src="https://img.shields.io/badge/ORCID-0009--0004--6450--2672-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0004-6450-2672" /></a>
 <img src="https://komarev.com/ghpvc/?username=shakib-svg&style=for-the-badge&color=f59e0b&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
@@ -143,6 +144,8 @@ Other work without a public repository: **multi-camera surveillance** (YOLOv10 +
 ---
 
 ## 📄 Publications
+
+All my publications are listed on [ORCID](https://orcid.org/0009-0004-6450-2672).
 
 1. **Evaluating the Impact of EMD-Derived Intrinsic Mode Functions on Atrial Fibrillation Detection**<br/>
    *ICABME 2025* · [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICABME66883.2025.11211811-00629B?style=flat-square&logo=ieee)](https://doi.org/10.1109/ICABME66883.2025.11211811)
